@@ -1,18 +1,9 @@
+// Arquivo que define a tela de detalhes de um produto do app
+
 import { useCallback, useState } from 'react';
 import { Alert, ScrollView, StyleSheet, View } from 'react-native';
-import {
-  useFocusEffect,
-  useNavigation,
-  useRoute,
-} from '@react-navigation/native';
-import {
-  ActivityIndicator,
-  Button,
-  Chip,
-  Divider,
-  Surface,
-  Text,
-} from 'react-native-paper';
+import { useFocusEffect, useNavigation, useRoute } from '@react-navigation/native';
+import { ActivityIndicator, Button, Chip, Divider, Surface, Text } from 'react-native-paper';
 import ImagemProduto from '../components/ImagemProduto';
 import { apiFetch } from '../services/api';
 import { coresStocker } from '../theme/theme';

@@ -1,22 +1,9 @@
+// Arquivo que define a tela de movimentações do app
+
 import { useCallback, useState } from 'react';
-import {
-  Alert,
-  FlatList,
-  RefreshControl,
-  StyleSheet,
-  View,
-} from 'react-native';
+import { Alert, FlatList, RefreshControl, StyleSheet, View } from 'react-native';
 import { useFocusEffect } from '@react-navigation/native';
-import {
-  ActivityIndicator,
-  Button,
-  Card,
-  IconButton,
-  Searchbar,
-  SegmentedButtons,
-  Snackbar,
-  Text,
-} from 'react-native-paper';
+import { ActivityIndicator, Button, Card, IconButton, Searchbar, SegmentedButtons, Snackbar, Text } from 'react-native-paper';
 import ImagemProduto from '../components/ImagemProduto';
 import { apiFetch } from '../services/api';
 import { coresStocker } from '../theme/theme';

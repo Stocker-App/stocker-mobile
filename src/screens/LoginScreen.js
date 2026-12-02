@@ -1,11 +1,7 @@
+// Arquivo que define a tela de login do app
+
 import { useState } from 'react';
-import {
-  KeyboardAvoidingView,
-  Platform,
-  ScrollView,
-  StyleSheet,
-  View,
-} from 'react-native';
+import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View } from 'react-native';
 import { Button, HelperText, Surface, Text, TextInput } from 'react-native-paper';
 import useAuth from '../hooks/useAuth';
 import { API_URL } from '../services/api';

@@ -1,27 +1,13 @@
+// Arquivo que define a tela do dashboard do app
+
 import { useCallback, useState } from 'react';
-import {
-  RefreshControl,
-  ScrollView,
-  StyleSheet,
-  TouchableOpacity,
-  View,
-} from 'react-native';
+import { RefreshControl, ScrollView, StyleSheet, TouchableOpacity, View } from 'react-native';
 import { useFocusEffect, useNavigation } from '@react-navigation/native';
-import {
-  ActivityIndicator,
-  Button,
-  ProgressBar,
-  Surface,
-  Text,
-} from 'react-native-paper';
+import { ActivityIndicator, Button, ProgressBar, Surface, Text } from 'react-native-paper';
 import Svg, { G, Line, Rect, Text as SvgText } from 'react-native-svg';
 import { apiFetch } from '../services/api';
 import { coresStocker } from '../theme/theme';
-import {
-  formatarDataCurta,
-  formatarMoeda,
-  formatarNumero,
-} from '../utils/formatadores';
+import { formatarDataCurta, formatarMoeda, formatarNumero } from '../utils/formatadores';
 
 function paraDiaDoGrafico(item) {
   const [ano, mes, dia] = item.data.split('-').map(Number);

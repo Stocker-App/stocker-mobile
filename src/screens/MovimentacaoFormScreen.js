@@ -1,20 +1,9 @@
+// Arquivo que define o formulário da tela de movimentação de produtos do app
+
 import { useState } from 'react';
-import {
-  KeyboardAvoidingView,
-  Platform,
-  ScrollView,
-  StyleSheet,
-  View,
-} from 'react-native';
+import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View} from 'react-native';
 import { useNavigation, useRoute } from '@react-navigation/native';
-import {
-  Button,
-  HelperText,
-  SegmentedButtons,
-  Surface,
-  Text,
-  TextInput,
-} from 'react-native-paper';
+import { Button, HelperText, SegmentedButtons, Surface, Text, TextInput } from 'react-native-paper';
 import ImagemProduto from '../components/ImagemProduto';
 import { apiFetch } from '../services/api';
 import { coresStocker } from '../theme/theme';

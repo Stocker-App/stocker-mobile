@@ -1,3 +1,5 @@
+// Arquivo que define o componente ImagemProduto, que é usado para exibir a imagem de um produto no app
+
 import { useEffect, useState } from 'react';
 import { Image, StyleSheet, View } from 'react-native';
 import { MaterialCommunityIcons } from '@expo/vector-icons';

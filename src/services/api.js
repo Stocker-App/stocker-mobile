@@ -1,8 +1,11 @@
+// Arquivo que define a URL da API e funções auxiliares para requisições HTTP
+
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // No Expo, variáveis públicas começam com EXPO_PUBLIC_.
-// Em celular físico, substitua localhost pelo IP da sua máquina na rede local (ex.: http://192.168.0.15:8080)
-// usando um arquivo .env na raiz de stocker-mobile: EXPO_PUBLIC_API_URL=http://192.168.0.15:8080
+// Em celular físico, substitua localhost pelo IP da máquina na rede local
+// usando um arquivo .env na raiz do projeto:
+// Exemplo: EXPO_PUBLIC_API_URL=http://192.168.0.15:8080
 export const API_URL = process.env.EXPO_PUBLIC_API_URL || 'http://localhost:8080';
 
 let onUnauthorizedCallback = null;

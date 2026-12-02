@@ -1,3 +1,5 @@
+// Arquivo que define a navegação do app, incluindo telas de login, dashboard, produtos, movimentações e categorias
+
 import { Alert, StyleSheet, View } from 'react-native';
 import { DefaultTheme, NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';

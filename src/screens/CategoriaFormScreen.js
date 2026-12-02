@@ -1,3 +1,5 @@
+// Arquivo que define a tela de formulário para criar ou editar categorias
+
 import { useState } from 'react';
 import {
   KeyboardAvoidingView,

@@ -1,24 +1,9 @@
+// Arquivo que define a tela de produtos do app
+
 import { useCallback, useState } from 'react';
-import {
-  Alert,
-  FlatList,
-  RefreshControl,
-  ScrollView,
-  StyleSheet,
-  View,
-} from 'react-native';
+import { Alert, FlatList, RefreshControl, ScrollView, StyleSheet,View } from 'react-native';
 import { useFocusEffect, useNavigation } from '@react-navigation/native';
-import {
-  ActivityIndicator,
-  Button,
-  Card,
-  Chip,
-  FAB,
-  IconButton,
-  Searchbar,
-  Snackbar,
-  Text,
-} from 'react-native-paper';
+import { ActivityIndicator, Button, Card, Chip, FAB, IconButton, Searchbar, Snackbar, Text } from 'react-native-paper';
 import ImagemProduto from '../components/ImagemProduto';
 import { apiFetch } from '../services/api';
 import { coresStocker } from '../theme/theme';

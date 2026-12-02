@@ -1,3 +1,5 @@
+// Arquivo que define o contexto de autenticação do app, que é usado para gerenciar o estado de autenticação do usuário
+
 import { createContext, useCallback, useEffect, useReducer } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { registrarCallbackNaoAutorizado } from '../services/api';

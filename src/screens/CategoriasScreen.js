@@ -1,15 +1,9 @@
+// Arquivo que define a tela de categorias do app
+
 import { useCallback, useState } from 'react';
 import { Alert, FlatList, RefreshControl, StyleSheet, View } from 'react-native';
 import { useFocusEffect, useNavigation } from '@react-navigation/native';
-import {
-  ActivityIndicator,
-  Button,
-  Card,
-  FAB,
-  IconButton,
-  Snackbar,
-  Text,
-} from 'react-native-paper';
+import { ActivityIndicator, Button, Card, FAB, IconButton, Snackbar, Text } from 'react-native-paper';
 import { apiFetch } from '../services/api';
 import { coresStocker } from '../theme/theme';
 

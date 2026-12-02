@@ -1,3 +1,5 @@
+// Arquivo que define o hook useAuth, que é usado para acessar o contexto de autenticação do app
+
 import { useContext } from 'react';
 import { AuthContext } from '../contexts/AuthContext';
 
