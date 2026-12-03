@@ -1,6 +1,10 @@
 # Stocker Mobile
 
-Aplicativo mobile em React Native (Expo) para controle de estoque de pequenos negócios, integrado à **Stocker API** (Spring Boot + PostgreSQL).
+Aplicativo mobile em React Native (Expo) para controle de estoque, integrado à **Stocker API** (Spring Boot + PostgreSQL).
+
+## Tema do app
+
+### Estoque para pequenos negócios
 
 ## Tecnologias do app
 
@@ -31,9 +35,19 @@ Aplicativo mobile em React Native (Expo) para controle de estoque de pequenos ne
   - `MovimentacaoForm`: registro de entrada/saída com prévia de saldo e validação
   - `CategoriaForm`: criação e edição de categorias
 
+## Documentação do projeto
+
+Os documentos complementares da entrega estão na pasta [`docs/`](docs/README.md):
+
+- [Documentação da API](docs/api.md): rotas, parâmetros, autenticação e exemplos de JSON.
+- [Arquitetura](docs/arquitetura.md): comunicação entre o app, a API e o banco.
+- [Esquema do banco de dados](docs/banco-de-dados.md): tabelas, campos principais e relacionamentos.
+- [Relatório de participação](docs/participacao.md): contribuição de cada integrante.
+
 ## Como executar
 
-> **ATENÇÃO**: é necessário que a Stocker API esteja rodando para que o app funcione! No momento, não é possível baixar por conta de restrições do [repositório do professor de back-end](https://github.com/lfernandonassau/MBF202602001), mas você pode utilizar o deploy público: <https://stocker-api-5opi.onrender.com>.  
+> **Atenção:** é necessário que a Stocker API esteja acessível para que o app funcione. Como o [repositório do back-end](https://github.com/lfernandonassau/MBF202602001) é privado para quem não tem permissão, use o deploy público: <https://stocker-api-5opi.onrender.com>.
+
 Como a API está sendo hospedada no **Render** com o plano gratuito, ela pode demorar a responder na primeira vez, pois o Render desliga a API quando ela fica inativa por muito tempo e precisa iniciá-la de novo. É importante levar isso em consideração ao testar para não confundir com o app bugado se demorar muito para responder de primeira!
 
 1. Baixe o ZIP ou clone o repositório. Se tiver baixado o ZIP, extraia em alguma pasta do seu dispositivo.
@@ -49,10 +63,10 @@ Como a API está sendo hospedada no **Render** com o plano gratuito, ela pode de
 4. Configure o endereço da API criando um arquivo `.env` na raiz da pasta do projeto (baseado no arquivo de exemplo `.env.example`, ou só modifique ele diretamente e remova o .example do final):
 
    ```env
-   EXPO_PUBLIC_API_URL=http://SEU_IP_LOCAL:8080
+   EXPO_PUBLIC_API_URL=https://stocker-api-5opi.onrender.com
    ```
 
-   > No celular físico (Expo Go), `localhost` aponta para o próprio telefone. Use o IP da máquina onde a Stocker API está rodando para evitar erros, como o deploy público mencionado acima.
+   > O arquivo `.env.example` já aponta para o deploy público. Para testar uma API local em um celular físico, substitua a URL pelo IP da máquina que executa a API; nesse caso, `localhost` aponta para o próprio telefone. Não inclua tokens, senhas ou outras credenciais nesse arquivo.
 
 5. Inicie o servidor do Expo:
 
