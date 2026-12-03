@@ -438,7 +438,7 @@ const styles = StyleSheet.create({
     gap: 10,
   },
   kpiCard: {
-    width: '48.5%',
+    width: '48%',
     backgroundColor: coresStocker.fundoClaro,
     borderRadius: 14,
     padding: 14,

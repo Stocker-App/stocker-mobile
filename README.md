@@ -37,7 +37,7 @@ Aplicativo mobile em React Native (Expo) para controle de estoque, integrado à 
 
 ## Documentação do projeto
 
-Os documentos complementares da entrega estão na pasta [`docs/`](docs/README.md):
+Os documentos complementares da entrega estão na pasta [`docs/`](docs/):
 
 - [Documentação da API](docs/api.md): rotas, parâmetros, autenticação e exemplos de JSON.
 - [Arquitetura](docs/arquitetura.md): comunicação entre o app, a API e o banco.

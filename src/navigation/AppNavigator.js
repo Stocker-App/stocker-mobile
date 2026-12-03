@@ -143,6 +143,7 @@ export default function AppNavigator() {
           headerStyle: { backgroundColor: coresStocker.primaria },
           headerTintColor: coresStocker.creme,
           headerTitleStyle: { fontWeight: '700' },
+          animation: 'default',
         }}
       >
         {!autenticado ? (
@@ -161,7 +162,7 @@ export default function AppNavigator() {
             <Stack.Screen
               name="ProdutoDetalhes"
               component={ProdutoDetalhesScreen}
-              options={{ title: 'Detalhes do Produto' }}
+              options={{ title: 'Detalhes do Produto', animation: 'default' }}
             />
             <Stack.Screen
               name="ProdutoForm"
@@ -173,7 +174,7 @@ export default function AppNavigator() {
             <Stack.Screen
               name="MovimentacaoForm"
               component={MovimentacaoFormScreen}
-              options={{ title: 'Movimentar Estoque' }}
+              options={{ title: 'Movimentar Estoque', animation: 'default' }}
             />
             <Stack.Screen
               name="CategoriaForm"
